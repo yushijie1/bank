@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Interface</title>
+    <link rel="stylesheet" href="/static/css/ATM.css">
+    <style>
+
+        .menu-container{
+            display:flex;
+            justify-content: space-between;
+            height: 50%;
+            width: 50%;
+            margin: auto;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            background-color: aqua;
+            padding: 20px;
+        
+        }
+        .welcome-message {
+            color:"black";
+            font-size: "24px";
+            text-align:center;
+        }
+        .loging{
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+        .menu-left {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: left;
+        }
+        .menu-right{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: right;
+        }
+        .menu-left a{
+            box-shadow:0 0 5px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+
+        .menu-right a{
+            box-shadow:0 0 5px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    
+    <div>
+        <h1 class="welcome-message">欢迎来的银行系统</h1>
+        <a href="" class="loging">登录</a>
+    </div>
+    <div class="menu-container">
+        <div class="menu-left">
+            <a href="http://127.0.0.1:9001/Create_account/">创建新用户</a>
+            <a href="http://127.0.0.1:9001/Query_money/">查询余额</a>
+            <a href="http://127.0.0.1:9001/transfer/">转账</a>
+            <a href="http://127.0.0.1:9001/Account_frozen/?status=0" onclick="return confirm('确认锁定该账户？该操作不可逆！')">锁定账户</a>
+        </div>
+        <div class="menu-right" >
+            <a href="http://127.0.0.1:9001/Save_Money/">存钱</a>
+            <a href="http://127.0.0.1:9001/Withdraw_money/">取钱</a>
+            <a href="http://127.0.0.1:9001/Change_password/">修改密码</a>
+        </div>
+    </div>
+
+</body>
+</html>
